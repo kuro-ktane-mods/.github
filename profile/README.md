@@ -10,4 +10,4 @@ Join the [Discord server](https://discord.gg/K6uQMyBcYZ) for support and to find
 
 **Note: these were some of my first programming projects, and the code quality shows.
 I may come back to rewrite all or some of the mods eventually, but it's not a priority.
-All the modules are in a 'finished' state, and they will only receive bugfixes for the forseeable future.**
+All the modules are in a 'finished' state, and they will only receive bugfixes for the foreseeable future.**
